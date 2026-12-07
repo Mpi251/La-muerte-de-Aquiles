@@ -1,0 +1,1 @@
+Aquí van las pinturas en WebP, 1600 × 900 px (16:9), con los nombres que figuran en cada nodo. Si cambias una imagen, revisa también su texto alternativo (alt) y, si cambia la composición, las coordenadas de su escena en efectos.js.

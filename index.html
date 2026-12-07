@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ficción interactiva sobre la última mañana de Aquiles en Troya, a partir de La canción de Aquiles de Madeline Miller.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8F%BA%3C/text%3E%3C/svg%3E">
+<title>La última mañana en Troya · La muerte de Aquiles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="inicio">
+<nav aria-label="Navegación"><a href="index.html">Inicio</a><a href="nodo02.html">Patroclo</a><a href="nodo03.html">Paris</a><a href="nodo04.html">Aquiles</a></nav>
+<main>
+<div class="escena"><div class="lienzo"><img class="fondo" fetchpriority="high" src="img/troya-amanecer-murallas.webp" alt="Las almenas de Troya al amanecer, frente al mar" width="1600" height="900" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder fondo',textContent:'Imagen pendiente: img/troya-amanecer-murallas.webp'}))"></div></div>
+<div class="velo suave"></div>
+<div class="libro">
+<div class="cinta"></div><div class="borla"></div><p class="voz">Una ficción interactiva</p><h1>La última mañana en Troya</h1><div class="filete"></div>
+<div class="texto"><p><span class="cap">D</span>iez años lleva el cerco de Troya. Diez veranos de sal, polvo y humo de piras, y los aqueos siguen acampados frente a unas murallas que no ceden. Entre todos los guerreros, uno brilla más que el resto: Aquiles, hijo del rey Peleo y de la nereida Tetis, mitad hombre, mitad promesa de los dioses.</p><p>Su camino hasta aquí fue largo. Creció en Ftía, y el centauro Quirón le enseñó el arco, la lira y el arte de curar en las laderas del monte Pelión. En el palacio de su padre conoció a Patroclo, un muchacho desterrado, y entre ambos nació un lazo que ni la diosa que lo parió pudo romper. Antes de que Aquiles supiera caminar, una profecía ya pesaba sobre él: o una vida larga y sin nombre, o una vida breve y una gloria que nunca se apagaría. Eligió la gloria y zarpó hacia Troya.</p><p>La guerra le dio fama y se la cobró entera. Se enemistó con Agamenón y se retiró del combate. Patroclo vistió su armadura para salvar a los aqueos y cayó bajo la lanza de Héctor. Aquiles, enloquecido de dolor, mató a Héctor y se quedó sin nada que ganar.</p><p>Hoy amanece otra vez sobre las murallas. Nadie lo dice, pero el final está cerca. Hay tres miradas para vivir esta mañana.</p></div>
+<p class="pregunta">¿Con cuál la verás?</p>
+<ul class="opciones"><li><a href="nodo02.html">Mirar con Patroclo</a></li><li><a href="nodo03.html">Mirar con Paris</a></li><li><a href="nodo04.html">Mirar con Aquiles</a></li></ul>
+</div>
+</main>
+<script src="efectos.js"></script>
+<script src="escribir.js"></script>
+<script>
+escribir(document.querySelector("main"));</script>
+</body>
+</html>
